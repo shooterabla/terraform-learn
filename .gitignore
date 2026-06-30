@@ -1,0 +1,10 @@
+# local .terrafomr dir
+.terraform/*
+
+# tf state files
+*.tfstate
+*.tfstate
+
+#tf valriable file
+
+*tf.vars

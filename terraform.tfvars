@@ -1,0 +1,7 @@
+vpc_cidr_block = "10.0.0.0/16"
+subnet_cidr_block = "10.0.10.0/24"
+avail_zone = "sa-east-1a"
+env_prefix = "dev"
+my_ip = "167.61.163.251/32"
+instance_type = "t3.micro"
+pub_key_location = "~/.ssh/id_ed25519.pub"
